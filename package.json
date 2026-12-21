@@ -13,7 +13,8 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --ext .ts,.tsx",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "postinstall": "wxt prepare"
   },
   "devDependencies": {
     "@types/chrome": "0.0.270",
